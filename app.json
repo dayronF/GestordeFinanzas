@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "FinanzasYa",
+    "slug": "finanzasya",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0F1B2D"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F1B2D"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
